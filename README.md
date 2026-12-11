@@ -1,5 +1,11 @@
 # 📧 Supplier Order Automation — Power Automate + Excel Online
 
+[![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?logo=powerautomate&logoColor=white)](https://www.microsoft.com/power-platform/products/power-automate)
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+[![Microsoft Outlook](https://img.shields.io/badge/Microsoft_Outlook-0078D4?logo=microsoftoutlook&logoColor=white)](https://www.microsoft.com/microsoft-365/outlook/email-and-calendar-software-microsoft-outlook)
+[![OneDrive](https://img.shields.io/badge/OneDrive-0078D4?logo=microsoftonedrive&logoColor=white)](https://www.microsoft.com/microsoft-365/onedrive/online-cloud-storage)
+
+
 Automated flow that captures supplier order emails and logs them into a shared Excel file in OneDrive — zero manual data entry.
 
 ## 🔍 The Problem
