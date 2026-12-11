@@ -87,4 +87,4 @@ A Power Automate cloud flow that runs automatically on every incoming order emai
 
 ---
 
-*Built by [Jowi](https://github.com/hackedbywoji) — IT technician focused on automation (Python, Power Automate, Azure).*
+*Built by [Jowi](https://github.com/jowigutierrez) — IT technician focused on automation (Python, Power Automate, Azure).*
